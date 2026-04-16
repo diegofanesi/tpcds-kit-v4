@@ -738,7 +738,7 @@ dateScaling(int nTable, ds_key_t jDate)
 ds_key_t
 getUpdateBase(int nTable)
 {
-   return(arRowcount[nTable - S_BRAND].kNextInsertValue);
+   return(arRowcount[nTable].kNextInsertValue);
 }
 
 /*
