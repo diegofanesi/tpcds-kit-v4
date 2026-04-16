@@ -77,7 +77,7 @@ create table date_dim
 (
     d_date_sk                 integer               not null,
     d_date_id                 char(16)              not null,
-    d_date                    date                  not null,
+    d_date                    date                          ,
     d_month_seq               integer                       ,
     d_week_seq                integer                       ,
     d_quarter_seq             integer                       ,
@@ -140,7 +140,7 @@ create table time_dim
 (
     t_time_sk                 integer               not null,
     t_time_id                 char(16)              not null,
-    t_time                    integer               not null,
+    t_time                    integer                       ,
     t_hour                    integer                       ,
     t_minute                  integer                       ,
     t_second                  integer                       ,
