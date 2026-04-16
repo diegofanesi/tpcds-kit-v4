@@ -1,0 +1,11 @@
+tools/dsdgen
+tools/dsqgen
+tools/*.o
+tools/tables.h
+tools/y.tab.c
+tools/y.tab.h
+tools/tokenizer.c
+tools/lex.yy.c
+*.dat
+*.dsv
+.DS_Store
