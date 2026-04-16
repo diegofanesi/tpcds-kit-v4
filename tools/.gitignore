@@ -1,0 +1,17 @@
+dsdgen
+dsqgen
+distcomp
+mkheader
+checksum
+*.o
+tags
+.ctags_updated
+tables.h
+columns.h
+streams.h
+y.tab.c
+y.tab.h
+tokenizer.c
+lex.yy.c
+tpcds.idx
+tpcds.idx.h
