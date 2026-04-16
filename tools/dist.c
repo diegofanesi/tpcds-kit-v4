@@ -38,7 +38,9 @@
 #include <stdio.h>
 #include <fcntl.h>
 #include <assert.h>
+#ifndef USE_STDLIB_H
 #include <malloc.h>
+#endif
 #ifdef WIN32
 #include <io.h>
 #include <stdlib.h>
@@ -51,10 +53,6 @@
 #ifdef NCR
 #include <sys/types.h>
 #endif
-#ifndef USE_STDLIB_H
-#include <malloc.h>
-#endif
-#include "config.h"
 #include "decimal.h"
 #include "date.h"
 #include "dist.h"
